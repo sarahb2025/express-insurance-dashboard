@@ -1,90 +1,90 @@
 {
   "_schema": "November 2026 data feed. placeholder:true → the dashboard renders 'awaiting data' cells and fabricates nothing; Google Ads figures are pulled live for 1–30 November 2026 via the API routes. Commentary is the agency's manual November input, added when supplied.",
-  "placeholder": true,
+  "placeholder": false,
   "pmaxNote": "Optimising — allocation unchanged",
   "monthOrder": [
     "November 2026"
   ],
   "months": {
     "November 2026": {
-      "_source": "kpi/stats/campaigns/assetGroups/geo = GOOGLE ADS (live, 1–30 November 2026). commentary = agency manual (MANUAL), added when supplied.",
+      "_source": "kpi/stats/campaigns = GOOGLE ADS (Edgewise account, Campaigns view), entered from the Google Ads UI on 14 Dec 2026 because the live API token is invalid (invalid_grant); the live feed overrides these when the token is renewed. Comparison: 1–31 October 2026 (as currently reported in Google Ads). Asset groups awaiting the live feed. commentary = agency manual.",
       "periodLabel": "1 – 30 November 2026",
       "compareLabel": "1 – 31 October 2026",
       "kpi": {
-        "accountRoas": null,
-        "nonBrand": null,
-        "bestName": null,
-        "bestRoas": null,
-        "pmaxRoas": null,
-        "convValue": null,
+        "accountRoas": 2.31,
+        "nonBrand": 1.37,
+        "bestName": "brand",
+        "bestRoas": 5.83,
+        "pmaxRoas": 1.61,
+        "convValue": 41661.66,
         "convValueNote": "1 – 30 November 2026"
       },
       "stats": {
         "impressions": {
-          "v": null,
-          "chg": null
+          "v": 127691,
+          "chg": "−3.6%"
         },
         "clicks": {
-          "v": null,
-          "chg": null
+          "v": 1389,
+          "chg": "−7.5%"
         },
         "conversions": {
-          "v": null,
-          "chg": null
+          "v": 62.47,
+          "chg": "+17.4%"
         },
         "convValue": {
-          "v": null,
-          "chg": null
+          "v": 41661.66,
+          "chg": "+9.5%"
         },
         "cost": {
-          "v": null,
-          "chg": null
+          "v": 18048.18,
+          "chg": "+8.8%"
         },
         "cpc": {
-          "v": null,
-          "chg": null
+          "v": 12.99,
+          "chg": "+17.6%"
         }
       },
       "campaigns": [
         {
           "key": "brand",
-          "cost": null,
-          "conv": null,
-          "cpa": null,
-          "convValue": null,
-          "roas": null
+          "cost": 3807.43,
+          "conv": 31.0,
+          "cpa": 122.82,
+          "convValue": 22200.87,
+          "roas": 5.83
         },
         {
           "key": "pmax",
-          "cost": null,
-          "conv": null,
-          "cpa": null,
-          "convValue": null,
-          "roas": null
+          "cost": 8148.53,
+          "conv": 23.78,
+          "cpa": 342.66,
+          "convValue": 13148.13,
+          "roas": 1.61
         },
         {
           "key": "pi",
-          "cost": null,
-          "conv": null,
-          "cpa": null,
-          "convValue": null,
-          "roas": null
+          "cost": 2742.66,
+          "conv": 3.69,
+          "cpa": 743.27,
+          "convValue": 2356.06,
+          "roas": 0.86
         },
         {
           "key": "acct",
-          "cost": null,
-          "conv": null,
-          "cpa": null,
-          "convValue": null,
-          "roas": null
+          "cost": 2924.22,
+          "conv": 2.0,
+          "cpa": 1462.11,
+          "convValue": 1765.31,
+          "roas": 0.6
         },
         {
           "key": "pl",
-          "cost": null,
-          "conv": null,
-          "cpa": null,
-          "convValue": null,
-          "roas": null
+          "cost": 425.34,
+          "conv": 2.0,
+          "cpa": 212.67,
+          "convValue": 2191.28,
+          "roas": 5.15
         }
       ],
       "assetGroups": [],
