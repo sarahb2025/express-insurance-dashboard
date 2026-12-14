@@ -1,0 +1,115 @@
+{
+  "_schema": "December 2026 data feed (1–10 December, final period of the commitment). placeholder:true → the dashboard renders 'awaiting data' cells and fabricates nothing; Google Ads figures are pulled live for 1–10 December 2026 via the API routes. Commentary is the agency's manual December input, added when supplied.",
+  "placeholder": true,
+  "pmaxNote": "Optimising — allocation unchanged",
+  "monthOrder": [
+    "December 2026"
+  ],
+  "months": {
+    "December 2026": {
+      "_source": "kpi/stats/campaigns/assetGroups/geo = GOOGLE ADS (live, 1–10 December 2026). commentary = agency manual (MANUAL), added when supplied.",
+      "periodLabel": "1 – 10 December 2026",
+      "compareLabel": "1 – 10 November 2026",
+      "kpi": {
+        "accountRoas": null,
+        "nonBrand": null,
+        "bestName": null,
+        "bestRoas": null,
+        "pmaxRoas": null,
+        "convValue": null,
+        "convValueNote": "1 – 10 December 2026"
+      },
+      "stats": {
+        "impressions": {
+          "v": null,
+          "chg": null
+        },
+        "clicks": {
+          "v": null,
+          "chg": null
+        },
+        "conversions": {
+          "v": null,
+          "chg": null
+        },
+        "convValue": {
+          "v": null,
+          "chg": null
+        },
+        "cost": {
+          "v": null,
+          "chg": null
+        },
+        "cpc": {
+          "v": null,
+          "chg": null
+        }
+      },
+      "campaigns": [
+        {
+          "key": "brand",
+          "cost": null,
+          "conv": null,
+          "cpa": null,
+          "convValue": null,
+          "roas": null
+        },
+        {
+          "key": "pmax",
+          "cost": null,
+          "conv": null,
+          "cpa": null,
+          "convValue": null,
+          "roas": null
+        },
+        {
+          "key": "pi",
+          "cost": null,
+          "conv": null,
+          "cpa": null,
+          "convValue": null,
+          "roas": null
+        },
+        {
+          "key": "acct",
+          "cost": null,
+          "conv": null,
+          "cpa": null,
+          "convValue": null,
+          "roas": null
+        },
+        {
+          "key": "pl",
+          "cost": null,
+          "conv": null,
+          "cpa": null,
+          "convValue": null,
+          "roas": null
+        }
+      ],
+      "assetGroups": [],
+      "geo": {
+        "periodLabel": "All campaigns · 1 – 10 December 2026 · User location (Google Ads)",
+        "locations": []
+      }
+    }
+  },
+  "last30": {
+    "periodLabel": "Last 30 days",
+    "compareLabel": "Previous 30 days",
+    "kpi": {},
+    "stats": {},
+    "campaigns": [],
+    "geo": {
+      "locations": []
+    }
+  },
+  "custom": {
+    "dailyRates": {},
+    "campaignDailyRates": {},
+    "geoDailyRates": {},
+    "monthFactor": {}
+  },
+  "budgetTotal": 18000,
+  "commentary": {}
+}
