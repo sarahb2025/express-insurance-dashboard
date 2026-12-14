@@ -230,7 +230,7 @@ await check('/reports/2026-10/index.html', 'OCTOBER report: Google Ads figures +
 
 // NOVEMBER report — 1–30 November 2026. Placeholders until the
 // live Google Ads feed responds; commentary is empty until supplied, so those boxes hide.
-await check('/reports/2026-11/index.html', 'NOVEMBER report: placeholders + $18K + Nov period + commentary hidden', async (p) => {
+await check('/reports/2026-11/index.html', 'NOVEMBER report: Google Ads figures + $18K + Nov period + commentary hidden', async (p) => {
   const kpi = (await p.textContent('.kpi-bar .kpi-item:nth-child(2) .kpi-val'))?.trim();
   const budgetKpi = (await p.textContent('.kpi-bar .kpi-item:nth-child(1) .kpi-val'))?.trim();
   const body = await p.textContent('body');
@@ -240,10 +240,10 @@ await check('/reports/2026-11/index.html', 'NOVEMBER report: placeholders + $18K
   const vis = async (sel) => { const el = await p.$(sel); return el ? el.isVisible() : false; };
   const commentaryHidden = !(await vis('#pmax-commentary')) && !(await vis('#ga4-commentary')) &&
                            !(await vis('#geo-commentary')) && !(await vis('#lp-commentary'));
-  const noOctober = !/October/.test(body.replace('1 – 31 October 2026',''));
+  const noOctober = !/October/.test(body.replace(/1 – 31 October 2026/g,''));
   const noName = !/\bSarah\b/i.test(body) && !/kirsten/i.test(body);
   return {
-    ok: kpi === '—' && budgetKpi === '$18K' && banner.includes('November 2026') &&
+    ok: kpi === '2.31' && budgetKpi === '$18K' && banner.includes('November 2026') &&
         periodNov && compareOct && commentaryHidden && noOctober && noName,
     kpi, budgetKpi, periodNov, compareOct, commentaryHidden, noOctober, noName,
   };
@@ -251,7 +251,7 @@ await check('/reports/2026-11/index.html', 'NOVEMBER report: placeholders + $18K
 
 // DECEMBER report — final 1–10 December period of the commitment. Placeholders until the
 // live Google Ads feed responds; commentary is empty until supplied, so those boxes hide.
-await check('/reports/2026-12/index.html', 'DECEMBER report: placeholders + $18K + 1–10 Dec period + commentary hidden', async (p) => {
+await check('/reports/2026-12/index.html', 'DECEMBER report: Google Ads figures + $18K + 1–10 Dec period + commentary hidden', async (p) => {
   const kpi = (await p.textContent('.kpi-bar .kpi-item:nth-child(2) .kpi-val'))?.trim();
   const budgetKpi = (await p.textContent('.kpi-bar .kpi-item:nth-child(1) .kpi-val'))?.trim();
   const body = await p.textContent('body');
@@ -264,7 +264,7 @@ await check('/reports/2026-12/index.html', 'DECEMBER report: placeholders + $18K
   const noOctober = !/October/.test(body);
   const noName = !/\bSarah\b/i.test(body) && !/kirsten/i.test(body);
   return {
-    ok: kpi === '—' && budgetKpi === '$18K' && banner.includes('1–10 December') &&
+    ok: kpi === '2.46' && budgetKpi === '$18K' && banner.includes('1–10 December') &&
         periodDec && compareNov && commentaryHidden && noOctober && noName,
     kpi, budgetKpi, periodDec, compareNov, commentaryHidden, noOctober, noName,
   };
