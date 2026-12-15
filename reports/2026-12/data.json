@@ -87,7 +87,22 @@
           "roas": 0.0
         }
       ],
-      "assetGroups": [],
+      "assetGroups": [
+        {
+          "name": "General",
+          "spend": null,
+          "conv": 11,
+          "convValue": null,
+          "roas": 1.65
+        },
+        {
+          "name": "Accounting",
+          "spend": null,
+          "conv": 4,
+          "convValue": null,
+          "roas": 1.95
+        }
+      ],
       "geo": {
         "periodLabel": "All campaigns · 1 – 10 December 2026 · User location (Google Ads)",
         "locations": []
@@ -111,5 +126,12 @@
     "monthFactor": {}
   },
   "budgetTotal": 18000,
-  "commentary": {}
+  "commentary": {
+    "pmax": "Express Insurance recorded 26 conversions from $6,677.95 in Google Ads spend during its final reporting period of 1–10 December, generating $16,417.05 in conversion value and an overall ROAS of 2.46. Brand remained the strongest Search campaign, delivering 7.41 conversions at a ROAS of 5.11. Accountant Insurance generated 2.59 conversions at a ROAS of 2.77, while Professional Indemnity recorded 1 conversion at a ROAS of 1.79. Public Liability recorded no conversions during this period. Performance Max contributed the largest conversion volume, with 15 conversions at a ROAS of 1.70. General remained the main contributor, generating 11 conversions at a ROAS of 1.65, while Accounting delivered 4 conversions at a slightly stronger ROAS of 1.95. The account was paused following the final 10-day reporting period.",
+    "ga4": "GA4 recorded 229 Paid Search sessions and 358 Cross-network sessions during 1–10 December. Paid Search continued to show stronger engagement quality, with a 76.0% engagement rate, an average engagement time of 2 minutes 48 seconds and a 28.0% session key event rate. Cross-network generated more sessions, with a 60.3% engagement rate, an average engagement time of 1 minute 46 seconds and a 14.8% session key event rate. Both channels contributed to website activity, although Paid Search attracted more engaged visitors and showed a stronger rate of key event activity.",
+    "landing": {
+      "headline": "Landing pages — 1–10 December",
+      "body": "The homepage remained the main landing page for paid traffic, generating 133 Paid Search sessions with an 88.0% engagement rate and over 3 minutes of average engagement time. Cross-network contributed another 128 homepage sessions with a 67.2% engagement rate. The Transit Insurance landing page also showed encouraging Cross-network engagement, with 49 sessions and an average engagement time of over 3 minutes. The Accountant Insurance landing page continued to show differences in traffic quality between channels. Paid Search generated 21 sessions with an 81.0% engagement rate and nearly 3 minutes of average engagement time. Cross-network delivered 33 sessions with a 21.2% engagement rate and no recorded key events, indicating that Accountant traffic quality remained an area for improvement at the end of the reporting period."
+    }
+  }
 }
