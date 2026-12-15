@@ -87,7 +87,22 @@
           "roas": 5.15
         }
       ],
-      "assetGroups": [],
+      "assetGroups": [
+        {
+          "name": "General",
+          "spend": null,
+          "conv": 19.78,
+          "convValue": null,
+          "roas": 1.45
+        },
+        {
+          "name": "Accounting",
+          "spend": null,
+          "conv": 4,
+          "convValue": null,
+          "roas": 2.63
+        }
+      ],
       "geo": {
         "periodLabel": "All campaigns · 1 – 30 November 2026 · User location (Google Ads)",
         "locations": []
@@ -111,5 +126,12 @@
     "monthFactor": {}
   },
   "budgetTotal": 18000,
-  "commentary": {}
+  "commentary": {
+    "pmax": "November recorded 62.47 conversions from $18,048.18 in total spend, generating $41,661.66 in conversion value and an overall ROAS of 2.31. Brand remained the strongest campaign, delivering 31 conversions at a ROAS of 5.83, while Performance Max contributed 23.78 conversions at a ROAS of 1.61. Public Liability also performed well with 2 conversions at a ROAS of 5.15, although Professional Indemnity and Accountant Insurance continued to face challenges with higher acquisition costs. Within PMax, General remained the main contributor with 19.78 conversions at a ROAS of 1.45, while Accounting delivered 4 conversions at a stronger ROAS of 2.63. November optimisations focused on refining search traffic quality, improving ad messaging, resolving asset policy restrictions and adjusting budgets to support delivery. General PMax and the non-brand Search campaigns remain the key areas for improving conversion efficiency.",
+    "ga4": "GA4 recorded 705 Paid Search sessions and 867 Cross-network sessions during November. Paid Search showed strong engagement, with a 69.1% engagement rate, an average engagement time of 2 minutes 25 seconds and a 23.7% session key event rate. Cross-network generated higher traffic volume, with a 59.6% engagement rate, an average engagement time of 1 minute 34 seconds and a 15.7% session key event rate. While both channels contributed to website activity, Paid Search continued to attract more engaged visitors. Cross-network performance varied across landing pages, with strong engagement on the homepage and Transit Insurance page, but weaker results for Accountant Insurance.",
+    "landing": {
+      "headline": "Landing pages — November",
+      "body": "The homepage remained a key landing page for paid traffic in November, generating 370 Paid Search sessions with an 84.3% engagement rate and over 3 minutes of average engagement time. Cross-network also contributed 271 homepage sessions with a 66.4% engagement rate. The Transit Insurance landing page showed encouraging Cross-network engagement, recording 107 sessions with an 86.9% engagement rate. Accountant Insurance continued to show a noticeable difference between channels. Paid Search generated 57 sessions with an 86.0% engagement rate and over 2 minutes of average engagement time. In contrast, Cross-network delivered 149 sessions with a 20.8% engagement rate, an average engagement time of around 8 seconds and no recorded key events. Improving PMax Accounting traffic quality remains an important opportunity moving forward."
+    }
+  }
 }
